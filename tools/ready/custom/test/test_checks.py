@@ -17,7 +17,7 @@ def reached(path):
 
 
 class CheckTests(unittest.TestCase):
-    """74 the checks moved from tools/ready_repo.py run and cover what they did."""
+    """74 each check covers the paths it should, in its part."""
 
     def test_74_python_runs_ruff_format_and_the_unit_tests(self):
         self.assertEqual(reached("pipelines/sk.py"), ["ruff", "format", "unit tests"])
