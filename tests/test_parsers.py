@@ -217,7 +217,9 @@ Zeichen 108-4 - Gefälle.svg|alt=Zeichen 108-4Gefälle 4 %|Zeichen 108-4 Gefäll
             [("A1a", "Virage à droite"), ("B0", "Circulation interdite"), ("RA-009A", "Cross other side")],
         )
         entries, _ = parsers.gallery(r"\d{3}(?:-\d+)?", code_prefix=r"Zeichen ")(page)
-        self.assertEqual([(e.code, e.name) for e in entries], [("108-4", "Gefälle 4 %")])  # the alt text is not the caption
+        self.assertEqual(
+            [(e.code, e.name) for e in entries], [("108-4", "Gefälle 4 %")]
+        )  # the alt text is not the caption
 
 
 class BetweenTest(unittest.TestCase):
@@ -241,12 +243,18 @@ File:MUTCD W16-11P.svg|W16-11P<br>{{abbr|HOV|High-occupancy vehicle}}
 File:MUTCD S3-2 (old).svg|School bus turn ahead
 File:Speed Limit 55 Minimum 30 sign.svg|Not a MUTCD file
 </gallery>"""
-        parse = parsers.named_files(r"MUTCD (?P<code>[A-Z]+\d.*)\.svg", caption_code=r"[A-Z]+\d\S*\s+", ignore=r"\(old\)")
+        parse = parsers.named_files(
+            r"MUTCD (?P<code>[A-Z]+\d.*)\.svg", caption_code=r"[A-Z]+\d\S*\s+", ignore=r"\(old\)"
+        )
         entries, problems = parse(page)
         self.assertEqual(problems, [])
         self.assertEqual(
             [(e.code, e.name) for e in entries],
-            [("R1-6 (yellow)", "In-street pedestrian crossing"), ("R1-6", "In-street pedestrian crossing"), ("W16-11P", "HOV")],
+            [
+                ("R1-6 (yellow)", "In-street pedestrian crossing"),
+                ("R1-6", "In-street pedestrian crossing"),
+                ("W16-11P", "HOV"),
+            ],
         )
         with self.assertRaises(ValueError):
             parsers.named_files(r"MUTCD (.+)\.svg")
