@@ -12,7 +12,9 @@ second cell: a row that shows several drawings of one sign (the green,
 blue and white boards of Д1, Ж1 or Ж14, the left and right countdown markers
 А35.1) is one sign, with the drawing the page shows first. Images in the
 explanation cell (an older drawing, a related sign) are not read. Rows
-without code and image (notes on withdrawn numbers) are skipped. The image
+without code and image (notes on withdrawn numbers) are skipped, and so are
+rows with a code but neither image nor name: Ж23 and Ж24, numbers the
+regulation leaves out, which the page lists empty. The image
 of a row is used whatever its file is called: Д28 (park and ride) is drawn
 in "BG road sign Д27.svg", a P+T board named after the sign before it.
 
@@ -48,7 +50,8 @@ def parse(wikitext: str) -> tuple[list[Entry], list[Problem]]:
             continue
         code, image = cyrillic(strip_markup(cells[0])), _FILE.search(cells[1])
         if not image:
-            if code:
+            named = len(cells) > 2 and strip_markup(cells[2]).strip()
+            if code and named:
                 problems.append(Problem(file="", message=f"{code}: no image"))
             continue
         file = " ".join(image.group(1).replace("_", " ").split())

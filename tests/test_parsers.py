@@ -266,5 +266,69 @@ class CorrectionsTest(unittest.TestCase):
         self.assertEqual(len(changes), 1)
 
 
+BG_ROWS = """
+|-
+| style="text-align: center;" |Ж22
+| style="text-align: center;" |[[Файл:BG road sign Ж22.svg|безрамка|117x117пкс]]
+|Километричен знак
+|-
+| style="text-align: center;" |Ж23
+| style="text-align: center;" |
+|
+| rowspan="2" |В Наредбата липсват знаци Ж23 и Ж24
+|-
+| style="text-align: center;" |Ж24
+| style="text-align: center;" |
+|
+|-
+| style="text-align: center;" |Ж26
+| style="text-align: center;" |
+|Знак без чертеж
+|-
+| style="text-align: center;" |Ж27
+| style="text-align: center;" |
+|-
+"""
+
+
+class BulgarianRowsTest(unittest.TestCase):
+    def test_numbers_the_regulation_leaves_out_are_no_error(self):
+        # 96 the sync failed on Ж23 and Ж24, rows the page keeps empty as no such signs exist
+        from pipelines.countries.bg.parser import parse
+
+        entries, problems = parse(BG_ROWS)
+        self.assertEqual([(e.code, e.name) for e in entries], [("Ж22", "Километричен знак")])
+        self.assertEqual([p.message for p in problems], ["Ж26: no image"])
+
+    def test_edges(self):
+        # 96 empty page, a lone code cell, a row with only a code and an empty image cell
+        from pipelines.countries.bg.parser import parse
+
+        for wikitext in ("", "|-\n| Ж23\n|-\n", "|-\n| Ж23\n| \n|-\n", "|-\n| \n| \n| \n|-\n"):
+            with self.subTest(wikitext=wikitext):
+                self.assertEqual(parse(wikitext), ([], []))
+
+
+class LatvianFilesTest(unittest.TestCase):
+    def test_755_is_one_sign_whatever_its_sizes(self):
+        # 96 the sync failed on 755 (100), (200) and (300), three drawings of one sign
+        source = all_sources()["lv"]
+        page = "\n".join(
+            f"[[File:Latvia road sign {name}.svg]]"
+            for name in ("754", "755 (100)", "755 (200)", "755 (300)", "756", "755 (400)")
+        )
+        entries, problems = source.parser(page)
+        self.assertEqual(
+            [(e.file, e.code) for e in entries],
+            [
+                ("Latvia road sign 754.svg", "754"),
+                ("Latvia road sign 755 (100).svg", "755"),
+                ("Latvia road sign 756.svg", "756"),
+                ("Latvia road sign 755 (400).svg", "755"),
+            ],
+        )
+        self.assertEqual(problems, [])
+
+
 if __name__ == "__main__":
     unittest.main()

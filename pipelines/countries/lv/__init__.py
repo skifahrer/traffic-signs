@@ -28,9 +28,10 @@ each drawing the number the regulations give it. Not read:
 "Latvia road sign 524A.svg" (end of the customs zone, a sign of the 2011
 numbering, no longer in the regulations), "LV road sign 535a.svg" and
 "536a.svg" (the pedestrian crossing signs on a fluorescent board, the same
-signs 535 and 536) and "Latvia road sign 734C.svg" (a lane change sign
-that is not in the regulations); local road numbers ("V1035-LV.svg") have no
-sign code in the file name.
+signs 535 and 536), "Latvia road sign 734C.svg" (a lane change sign
+that is not in the regulations) and "Latvia road sign 755 (200).svg" and
+"(300).svg" on Commons (one sign 755, read from its "(100)" drawing);
+local road numbers ("V1035-LV.svg") have no sign code in the file name.
 """
 
 import os
@@ -55,7 +56,7 @@ SOURCE = Source(
         ),
     ],
     parser=parsers.between(
-        parsers.files(FILE, ignore=r" (?:524A|535a|536a|734C)\.svg$"),
+        parsers.files(FILE, ignore=r" (?:524A|535a|536a|734C|755 \((?:200|300)\))\.svg$"),
         end=r"^==\s*Historic signs\s*==",
     ),
     local_names="translations",
