@@ -4,16 +4,16 @@
   "country": "es",
   "code": "S-574b",
   "image": {
-    "file": "ten-kilometre-marker-toll-motorway-es.png",
-    "sha1": "3a8a83b7fbda8290aa577cfabc2ebcc27bac437c",
-    "source": "https://commons.wikimedia.org/wiki/File:S-574b.png",
-    "author": "Zawinul",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    "file": "ten-kilometre-marker-toll-motorway-es.svg",
+    "sha1": "d6a0cbc922a6ad4f8ad5b5f706eb9b85e04bc900",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-574b.svg",
+    "author": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "S-574b.png"
+    "file": "Spain traffic signal S-574b.svg"
   }
 }

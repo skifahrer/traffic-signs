@@ -4,16 +4,16 @@
   "country": "es",
   "code": "S-347",
   "image": {
-    "file": "exit-direction-sign-services-b-es.png",
-    "sha1": "681024ddfca51e2a86a2a415edcf974616379f48",
-    "source": "https://commons.wikimedia.org/wiki/File:S-347.png",
-    "author": "Zawinul",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    "file": "exit-direction-sign-services-b-es.svg",
+    "sha1": "6dae5aa36590f5d239b4b27ca414a6487c8b5fc6",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-347.svg",
+    "author": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "S-347.png"
+    "file": "Spain traffic signal S-347.svg"
   }
 }

@@ -5,15 +5,15 @@
   "code": "S-220",
   "image": {
     "file": "advance-direction-sign-es.svg",
-    "sha1": "79d0cb4d3404471f3b3ce187932cbcadb648c8ff",
-    "source": "https://commons.wikimedia.org/wiki/File:ES_S220.svg",
-    "author": "Yopaseopor",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    "sha1": "fcf67d76e95886ffe9fab76352d65c9ccd462d79",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-220.svg",
+    "author": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "ES S220.svg"
+    "file": "Spain traffic signal S-220.svg"
   }
 }

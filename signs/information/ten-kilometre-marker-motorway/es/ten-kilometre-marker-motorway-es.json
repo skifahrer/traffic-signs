@@ -4,16 +4,16 @@
   "country": "es",
   "code": "S-574a",
   "image": {
-    "file": "ten-kilometre-marker-motorway-es.png",
-    "sha1": "c24e42dbfe809d74b81415d864c4bf82c26ff14f",
-    "source": "https://commons.wikimedia.org/wiki/File:S-574.png",
-    "author": "Zawinul",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    "file": "ten-kilometre-marker-motorway-es.svg",
+    "sha1": "b0a222f1a3fd0e5c999d594090ee6981b16364ef",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-574a.svg",
+    "author": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "S-574.png"
+    "file": "Spain traffic signal S-574a.svg"
   }
 }

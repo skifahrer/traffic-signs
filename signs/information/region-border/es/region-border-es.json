@@ -4,16 +4,16 @@
   "country": "es",
   "code": "S-550",
   "image": {
-    "file": "region-border-es.png",
-    "sha1": "0b876916ebc3d7f561a04c1110510cbeed42b715",
-    "source": "https://commons.wikimedia.org/wiki/File:S-550.png",
-    "author": "Zawinul",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    "file": "region-border-es.svg",
+    "sha1": "b82bd8027a00b8b8ed836efdffa4ce7066611b0b",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-550_(Cantabria).svg",
+    "author": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "S-550.png"
+    "file": "Spain traffic signal S-550 (Cantabria).svg"
   }
 }

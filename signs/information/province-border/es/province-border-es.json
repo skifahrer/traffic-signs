@@ -4,16 +4,16 @@
   "country": "es",
   "code": "S-540",
   "image": {
-    "file": "province-border-es.png",
-    "sha1": "5a9613f09dec53e17e174cbf18fff1ed7d91b2bb",
-    "source": "https://commons.wikimedia.org/wiki/File:S-540.png",
-    "author": "Zawinul",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    "file": "province-border-es.svg",
+    "sha1": "e95a99c27f90273651a90461bcb06a3041fd2c52",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-540_(Lugo).svg",
+    "author": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "S-540.png"
+    "file": "Spain traffic signal S-540 (Lugo).svg"
   }
 }

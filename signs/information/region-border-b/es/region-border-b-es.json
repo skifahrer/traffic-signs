@@ -5,15 +5,15 @@
   "code": "S-560",
   "image": {
     "file": "region-border-b-es.svg",
-    "sha1": "c505de86609820e8649d9d585a38b78a74eac45c",
-    "source": "https://commons.wikimedia.org/wiki/File:IndicadorCAAndaluc%C3%ADa_Huelva2.svg",
-    "author": "NACLE",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    "sha1": "4516e29b662403b5d19885adfe4f5308b9ee36c4",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-560_(Andaluc%C3%ADa,_Almer%C3%ADa).svg",
+    "author": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "IndicadorCAAndalucía Huelva2.svg"
+    "file": "Spain traffic signal S-560 (Andalucía, Almería).svg"
   }
 }

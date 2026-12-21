@@ -4,16 +4,16 @@
   "country": "es",
   "code": "S-571",
   "image": {
-    "file": "kilometre-marker-motorway-european-route-es.png",
-    "sha1": "d311701c6aa65c44ef4efc077d9867bab48f2ec2",
-    "source": "https://commons.wikimedia.org/wiki/File:S-571_(2014).png",
-    "author": "Jack 31ES",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    "file": "kilometre-marker-motorway-european-route-es.svg",
+    "sha1": "279c7497073a527d2a398dd854e74c29aa05c350",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-571.svg",
+    "author": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "S-571 (2014).png"
+    "file": "Spain traffic signal S-571.svg"
   }
 }

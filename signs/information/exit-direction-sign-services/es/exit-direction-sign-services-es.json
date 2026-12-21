@@ -4,16 +4,16 @@
   "country": "es",
   "code": "S-344",
   "image": {
-    "file": "exit-direction-sign-services-es.png",
-    "sha1": "4b01cc084a30fd2a14a7e2009801dc3915fe83ab",
-    "source": "https://commons.wikimedia.org/wiki/File:S-344.png",
-    "author": "Zawinul",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    "file": "exit-direction-sign-services-es.svg",
+    "sha1": "0fb2664d712aaa677ac84d767c67a57858c63535",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_S-344.svg",
+    "author": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "license": "Public domain",
+    "license_url": null
   },
   "source": {
     "pipeline": "es-wikipedia",
     "page": "https://es.wikipedia.org/wiki/Anexo%3ASe%C3%B1ales_de_tr%C3%A1fico_de_indicaci%C3%B3n_de_Espa%C3%B1a",
-    "file": "S-344.png"
+    "file": "Spain traffic signal S-344.svg"
   }
 }
