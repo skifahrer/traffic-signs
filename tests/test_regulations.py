@@ -17,6 +17,13 @@ def speed_ok(value):
     return value is None or (type(value) is int and 5 <= value <= 200)
 
 
+def limits(country):
+    """Each context's numbers by vehicle, without the section."""
+    with open(os.path.join(REGULATIONS_DIR, f"{country}.json"), encoding="utf-8") as handle:
+        speed = json.load(handle)["speed"]
+    return {context: {k: v for k, v in limit.items() if k != "section"} for context, limit in speed.items()}
+
+
 class RegulationsTest(unittest.TestCase):
     def test_regulations_tree(self):
         names = sorted(os.listdir(REGULATIONS_DIR))
@@ -49,6 +56,36 @@ class RegulationsTest(unittest.TestCase):
                     if vehicle not in VEHICLES or not speed_ok(value):
                         problems.append(f"{name}: {context}.{vehicle} = {value!r}")
         self.assertEqual(problems, [])
+
+    def test_poland(self):
+        # 104 art. 20; expressways carry the single carriageway's number, the lower one
+        self.assertEqual(
+            limits("pl"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 90, "bus": 70, "hgv": 70, "trailer": 70},
+                "motorway": {"default": 140, "bus": 80, "hgv": 80, "trailer": 80},
+                "urban_motorway": {"default": 50},
+                "motorroad": {"default": 100, "bus": 80, "hgv": 80, "trailer": 80},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 20},
+            },
+        )
+
+    def test_slovenia(self):
+        # 104 ZPrCP 46.-48. člen; the stricter number where the law has several
+        self.assertEqual(
+            limits("si"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 90, "bus": 80, "hgv": 70},
+                "motorway": {"default": 130, "bus": 80, "hgv": 80, "trailer": 100},
+                "urban_motorway": {"default": 50},
+                "motorroad": {"default": 110, "bus": 80, "hgv": 70, "trailer": 100},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 10},
+            },
+        )
 
 
 if __name__ == "__main__":
