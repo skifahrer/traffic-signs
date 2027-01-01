@@ -44,8 +44,8 @@
       "section": "§ 20 Abs. 2 StVO"
     },
     "living_street": {
-      "default": 7,
-      "section": "§ 76b Abs. 3 StVO (Schrittgeschwindigkeit, ohne km/h-Wert)"
+      "default": 5,
+      "section": "§ 76b Abs. 3 StVO (Schrittgeschwindigkeit, ohne km/h-Wert; ca. 5 km/h: UVS Wien 03.07.1995, 03/08/1562/94)"
     }
   }
 }

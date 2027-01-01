@@ -59,7 +59,7 @@ class RegulationsTest(unittest.TestCase):
         self.assertEqual(problems, [])
 
     def test_austria(self):
-        # 103 StVO § 20, § 76b and KDV § 58
+        # 103 StVO § 20, § 76b and KDV § 58; walking pace, which has no number there, is 5
         motorway = {"default": 130, "bus": 100, "hgv": 80, "trailer": 80}
         self.assertEqual(
             limits("at"),
@@ -70,7 +70,7 @@ class RegulationsTest(unittest.TestCase):
                 "urban_motorway": motorway,
                 "motorroad": {"default": 100, "bus": 100, "hgv": 80, "trailer": 80},
                 "urban_motorroad": {"default": 50},
-                "living_street": {"default": 7},
+                "living_street": {"default": 5},
             },
         )
 
