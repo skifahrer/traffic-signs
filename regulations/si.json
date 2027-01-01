@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "si",
+  "law": {
+    "name": "Zakon o pravilih cestnega prometa (ZPrCP), Uradni list RS, št. 156/21 s spremembami",
+    "url": "https://pisrs.si/pregledPredpisa?id=ZAKO5793",
+    "version": "2026-10-30"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "46. člen (1) 1."
+    },
+    "rural": {
+      "default": 90,
+      "bus": 80,
+      "hgv": 70,
+      "section": "46. člen (3) 3.; 47. člen (1) 1., 2."
+    },
+    "motorway": {
+      "default": 130,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 100,
+      "section": "46. člen (3) 1.; 47. člen (1) 1.; 48. člen (1)"
+    },
+    "urban_motorway": {
+      "default": 50,
+      "section": "46. člen (1) 1."
+    },
+    "motorroad": {
+      "default": 110,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 100,
+      "section": "46. člen (3) 2.; 47. člen (1) 1.; 48. člen (1)"
+    },
+    "urban_motorroad": {
+      "default": 50,
+      "section": "46. člen (1) 1."
+    },
+    "living_street": {
+      "default": 10,
+      "section": "46. člen (1) 4."
+    }
+  }
+}
