@@ -41,8 +41,9 @@ class RegulationsTest(unittest.TestCase):
             if doc.get("unit", "km/h") not in ("km/h", "mph"):
                 problems.append(f"{name}: unknown unit {doc['unit']!r}")
             law = doc.get("law") or {}
-            if not (law.get("name") and law.get("url", "").startswith("https://")
-                    and DATE_RE.match(law.get("version", ""))):
+            if not (
+                law.get("name") and law.get("url", "").startswith("https://") and DATE_RE.match(law.get("version", ""))
+            ):
                 problems.append(f"{name}: law needs name, an https url and a YYYY-MM-DD version")
             speed = doc.get("speed") or {}
             if set(speed) != CONTEXTS:
@@ -56,6 +57,36 @@ class RegulationsTest(unittest.TestCase):
                     if vehicle not in VEHICLES or not speed_ok(value):
                         problems.append(f"{name}: {context}.{vehicle} = {value!r}")
         self.assertEqual(problems, [])
+
+    def test_poland(self):
+        # 104 art. 20; expressways carry the single carriageway's number, the lower one
+        self.assertEqual(
+            limits("pl"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 90, "bus": 70, "hgv": 70, "trailer": 70},
+                "motorway": {"default": 140, "bus": 80, "hgv": 80, "trailer": 80},
+                "urban_motorway": {"default": 50},
+                "motorroad": {"default": 100, "bus": 80, "hgv": 80, "trailer": 80},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 20},
+            },
+        )
+
+    def test_slovenia(self):
+        # 104 ZPrCP 46.-48. člen; the stricter number where the law has several
+        self.assertEqual(
+            limits("si"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 90, "bus": 80, "hgv": 70},
+                "motorway": {"default": 130, "bus": 80, "hgv": 80, "trailer": 100},
+                "urban_motorway": {"default": 50},
+                "motorroad": {"default": 110, "bus": 80, "hgv": 80, "trailer": 100},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 10},
+            },
+        )
 
     def test_switzerland(self):
         # 105 VRV art. 4a, 5 and SSV art. 22b; the signs, not the town, end a motorway's limit

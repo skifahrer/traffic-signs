@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "pl",
+  "law": {
+    "name": "Ustawa z dnia 20 czerwca 1997 r. Prawo o ruchu drogowym, Dz.U. 2024 poz. 1251 ze zm.",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/1997/602/text/U/D19970602Lj.pdf",
+    "version": "2027-01-01"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "art. 20 ust. 1"
+    },
+    "rural": {
+      "default": 90,
+      "bus": 70,
+      "hgv": 70,
+      "trailer": 70,
+      "section": "art. 20 ust. 3 pkt 1 lit. d, pkt 2 lit. b"
+    },
+    "motorway": {
+      "default": 140,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "art. 20 ust. 3 pkt 1 lit. a, pkt 2 lit. a, ust. 4"
+    },
+    "urban_motorway": {
+      "default": 50,
+      "section": "art. 20 ust. 1"
+    },
+    "motorroad": {
+      "default": 100,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "art. 20 ust. 3 pkt 1 lit. c, pkt 2 lit. a, ust. 4"
+    },
+    "urban_motorroad": {
+      "default": 50,
+      "section": "art. 20 ust. 1"
+    },
+    "living_street": {
+      "default": 20,
+      "section": "art. 20 ust. 2"
+    }
+  }
+}
