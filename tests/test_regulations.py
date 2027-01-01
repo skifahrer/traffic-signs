@@ -41,8 +41,9 @@ class RegulationsTest(unittest.TestCase):
             if doc.get("unit", "km/h") not in ("km/h", "mph"):
                 problems.append(f"{name}: unknown unit {doc['unit']!r}")
             law = doc.get("law") or {}
-            if not (law.get("name") and law.get("url", "").startswith("https://")
-                    and DATE_RE.match(law.get("version", ""))):
+            if not (
+                law.get("name") and law.get("url", "").startswith("https://") and DATE_RE.match(law.get("version", ""))
+            ):
                 problems.append(f"{name}: law needs name, an https url and a YYYY-MM-DD version")
             speed = doc.get("speed") or {}
             if set(speed) != CONTEXTS:
