@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "hr",
+  "law": {
+    "name": "Zakon o sigurnosti prometa na cestama, NN 67/08, s izmjenama do NN 145/24",
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2008_06_67_2224.html",
+    "version": "2024-12-21"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "čl. 53. st. 1."
+    },
+    "rural": {
+      "default": 90,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "čl. 54. st. 1. t. 3.; čl. 55. st. 1. t. 1."
+    },
+    "motorway": {
+      "default": 130,
+      "bus": 100,
+      "hgv": 90,
+      "trailer": 90,
+      "section": "čl. 54. st. 1. t. 1.; čl. 55. st. 2."
+    },
+    "urban_motorway": {
+      "default": 50,
+      "section": "čl. 53. st. 1."
+    },
+    "motorroad": {
+      "default": 110,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "čl. 54. st. 1. t. 2.; čl. 55. st. 1. t. 1."
+    },
+    "urban_motorroad": {
+      "default": 50,
+      "section": "čl. 53. st. 1."
+    },
+    "living_street": {
+      "default": 7,
+      "section": "čl. 2. st. 1. t. 25. (brzina hoda pješaka, without a number in km/h)"
+    }
+  }
+}

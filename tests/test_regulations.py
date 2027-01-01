@@ -88,6 +88,38 @@ class RegulationsTest(unittest.TestCase):
             },
         )
 
+    def test_switzerland(self):
+        # 105 VRV art. 4a, 5 and SSV art. 22b; the signs, not the town, end a motorway's limit
+        motorway = {"default": 120, "bus": 100, "hgv": 80, "trailer": 100}
+        motorroad = {"default": 100, "bus": 100, "hgv": 80, "trailer": 100}
+        self.assertEqual(
+            limits("ch"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 80},
+                "motorway": motorway,
+                "urban_motorway": motorway,
+                "motorroad": motorroad,
+                "urban_motorroad": motorroad,
+                "living_street": {"default": 20},
+            },
+        )
+
+    def test_croatia(self):
+        # 105 ZSPC čl. 53-55; walking pace, which has no number there, is 7
+        self.assertEqual(
+            limits("hr"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 90, "bus": 80, "hgv": 80, "trailer": 80},
+                "motorway": {"default": 130, "bus": 100, "hgv": 90, "trailer": 90},
+                "urban_motorway": {"default": 50},
+                "motorroad": {"default": 110, "bus": 80, "hgv": 80, "trailer": 80},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 7},
+            },
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
