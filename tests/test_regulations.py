@@ -88,6 +88,37 @@ class RegulationsTest(unittest.TestCase):
             },
         )
 
+    def test_ukraine(self):
+        # 106 PDR 12.4-12.6; a lorry has no number of its own, a motorroad's is the divided road's
+        motorroad = {"default": 110, "motorcycle": 80, "bus": 90, "trailer": 80}
+        self.assertEqual(
+            limits("ua"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 90, "motorcycle": 80, "trailer": 80},
+                "motorway": {"default": 130, "motorcycle": 80, "bus": 90, "trailer": 80},
+                "urban_motorway": {"default": 50},
+                "motorroad": motorroad,
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 20},
+            },
+        )
+
+    def test_romania(self):
+        # 106 OUG 195/2002 art. 49, 50; a lorry's is category C1's, the lowest
+        self.assertEqual(
+            limits("ro"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 90, "bus": 80, "hgv": 70, "trailer": 80},
+                "motorway": {"default": 130, "bus": 110, "hgv": 90, "trailer": 120},
+                "urban_motorway": {"default": 50},
+                "motorroad": {"default": 120, "bus": 100, "hgv": 85, "trailer": 110},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 20},
+            },
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
