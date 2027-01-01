@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "de",
+  "law": {
+    "name": "Straßenverkehrs-Ordnung (StVO) vom 6. März 2013, BGBl. I S. 367",
+    "url": "https://www.gesetze-im-internet.de/stvo_2013/",
+    "version": "2026-12-29"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "§ 3 Abs. 3 Nr. 1"
+    },
+    "rural": {
+      "default": 100,
+      "bus": 80,
+      "hgv": 60,
+      "trailer": 80,
+      "section": "§ 3 Abs. 3 Nr. 2"
+    },
+    "motorway": {
+      "default": null,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "§ 3 Abs. 3 Nr. 2, § 18 Abs. 5"
+    },
+    "urban_motorway": {
+      "default": null,
+      "bus": 80,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "§ 3 Abs. 3 Nr. 2, § 18 Abs. 5"
+    },
+    "motorroad": {
+      "default": 100,
+      "bus": 80,
+      "hgv": 60,
+      "trailer": 80,
+      "section": "§ 3 Abs. 3 Nr. 2, § 18 Abs. 5"
+    },
+    "urban_motorroad": {
+      "default": 50,
+      "section": "§ 3 Abs. 3 Nr. 1"
+    },
+    "living_street": {
+      "default": 7,
+      "section": "Anlage 3 Nr. 12, Zeichen 325.1 (Schrittgeschwindigkeit, ohne km/h-Wert)"
+    }
+  }
+}
