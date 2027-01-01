@@ -31,9 +31,9 @@
     "motorroad": {
       "default": 110,
       "bus": 80,
-      "hgv": 70,
+      "hgv": 80,
       "trailer": 100,
-      "section": "46. člen (3) 2.; 47. člen (1) 1., 2.; 48. člen (1)"
+      "section": "46. člen (3) 2.; 47. člen (1) 1.; 48. člen (1)"
     },
     "urban_motorroad": {
       "default": 50,

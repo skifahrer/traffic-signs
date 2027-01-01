@@ -81,7 +81,7 @@ class RegulationsTest(unittest.TestCase):
                 "rural": {"default": 90, "bus": 80, "hgv": 70},
                 "motorway": {"default": 130, "bus": 80, "hgv": 80, "trailer": 100},
                 "urban_motorway": {"default": 50},
-                "motorroad": {"default": 110, "bus": 80, "hgv": 70, "trailer": 100},
+                "motorroad": {"default": 110, "bus": 80, "hgv": 80, "trailer": 100},
                 "urban_motorroad": {"default": 50},
                 "living_street": {"default": 10},
             },
