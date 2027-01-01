@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "ch",
+  "law": {
+    "name": "Verkehrsregelnverordnung (VRV), SR 741.11; Signalisationsverordnung (SSV), SR 741.21",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de",
+    "version": "2027-01-01"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "Art. 4a Abs. 1 Bst. a VRV"
+    },
+    "rural": {
+      "default": 80,
+      "section": "Art. 4a Abs. 1 Bst. b VRV"
+    },
+    "motorway": {
+      "default": 120,
+      "bus": 100,
+      "hgv": 80,
+      "trailer": 100,
+      "section": "Art. 4a Abs. 1 Bst. d, Art. 5 Abs. 1 Bst. a, Abs. 2 VRV"
+    },
+    "urban_motorway": {
+      "default": 120,
+      "bus": 100,
+      "hgv": 80,
+      "trailer": 100,
+      "section": "Art. 4a Abs. 1 Bst. d, Art. 5 Abs. 1 Bst. a, Abs. 2 VRV"
+    },
+    "motorroad": {
+      "default": 100,
+      "bus": 100,
+      "hgv": 80,
+      "trailer": 100,
+      "section": "Art. 4a Abs. 1 Bst. c, Art. 5 Abs. 1 Bst. a, Abs. 2 VRV"
+    },
+    "urban_motorroad": {
+      "default": 100,
+      "bus": 100,
+      "hgv": 80,
+      "trailer": 100,
+      "section": "Art. 4a Abs. 1 Bst. c, Art. 5 Abs. 1 Bst. a, Abs. 2 VRV"
+    },
+    "living_street": {
+      "default": 20,
+      "section": "Art. 22b Abs. 2 SSV"
+    }
+  }
+}
