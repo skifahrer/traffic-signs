@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "ua",
+  "law": {
+    "name": "Правила дорожнього руху, постанова Кабінету Міністрів України від 10 жовтня 2001 р. № 1306",
+    "url": "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF",
+    "version": "2026-11-19"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "п. 12.4"
+    },
+    "rural": {
+      "default": 90,
+      "motorcycle": 80,
+      "trailer": 80,
+      "section": "п. 12.6 а, ґ"
+    },
+    "motorway": {
+      "default": 130,
+      "motorcycle": 80,
+      "bus": 90,
+      "trailer": 80,
+      "section": "п. 12.6 а, г, ґ"
+    },
+    "urban_motorway": {
+      "default": 50,
+      "section": "п. 12.4"
+    },
+    "motorroad": {
+      "default": 110,
+      "motorcycle": 80,
+      "bus": 90,
+      "trailer": 80,
+      "section": "п. 12.6 а, г, ґ"
+    },
+    "urban_motorroad": {
+      "default": 50,
+      "section": "п. 12.4"
+    },
+    "living_street": {
+      "default": 20,
+      "section": "п. 12.5"
+    }
+  }
+}

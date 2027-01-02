@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "ro",
+  "law": {
+    "name": "Ordonanța de urgență a Guvernului nr. 195/2002 privind circulația pe drumurile publice; Regulamentul aprobat prin HG nr. 1.391/2006",
+    "url": "https://legislatie.just.ro/Public/DetaliiDocument/316857",
+    "version": "2026-12-20"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "art. 49 alin. (1) OUG 195/2002"
+    },
+    "rural": {
+      "default": 90,
+      "bus": 80,
+      "hgv": 70,
+      "trailer": 80,
+      "section": "art. 49 alin. (4) lit. d), art. 50 alin. (1) lit. a)-c), alin. (2) OUG 195/2002"
+    },
+    "motorway": {
+      "default": 130,
+      "bus": 110,
+      "hgv": 90,
+      "trailer": 120,
+      "section": "art. 49 alin. (4) lit. a), art. 50 alin. (1) lit. a)-c), alin. (2) OUG 195/2002"
+    },
+    "urban_motorway": {
+      "default": 50,
+      "section": "art. 49 alin. (1) OUG 195/2002"
+    },
+    "motorroad": {
+      "default": 120,
+      "bus": 100,
+      "hgv": 85,
+      "trailer": 110,
+      "section": "art. 49 alin. (4) lit. b), art. 50 alin. (1) lit. a)-c), alin. (2) OUG 195/2002"
+    },
+    "urban_motorroad": {
+      "default": 50,
+      "section": "art. 49 alin. (1) OUG 195/2002"
+    },
+    "living_street": {
+      "default": 20,
+      "section": "art. 158 alin. (2) din Regulament (HG 1.391/2006)"
+    }
+  }
+}
