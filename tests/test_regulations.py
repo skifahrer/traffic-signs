@@ -151,6 +151,38 @@ class RegulationsTest(unittest.TestCase):
             },
         )
 
+    def test_austria(self):
+        # 103 StVO § 20, § 76b and KDV § 58; walking pace, which has no number there, is 5
+        motorway = {"default": 130, "bus": 100, "hgv": 80, "trailer": 80}
+        self.assertEqual(
+            limits("at"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 100, "bus": 80, "hgv": 70, "trailer": 70},
+                "motorway": motorway,
+                "urban_motorway": motorway,
+                "motorroad": {"default": 100, "bus": 100, "hgv": 80, "trailer": 80},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 5},
+            },
+        )
+
+    def test_germany(self):
+        # 103 StVO § 3, § 18 and Anlage 3; a car has no limit on a motorway
+        motorway = {"default": None, "bus": 80, "hgv": 80, "trailer": 80}
+        self.assertEqual(
+            limits("de"),
+            {
+                "urban": {"default": 50},
+                "rural": {"default": 100, "bus": 80, "hgv": 60, "trailer": 80},
+                "motorway": motorway,
+                "urban_motorway": motorway,
+                "motorroad": {"default": 100, "bus": 80, "hgv": 60, "trailer": 80},
+                "urban_motorroad": {"default": 50},
+                "living_street": {"default": 7},
+            },
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

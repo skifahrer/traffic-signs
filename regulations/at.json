@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/skifahrer/schemas/master/schema/v1/regulations.schema.json",
+  "country": "at",
+  "law": {
+    "name": "Straßenverkehrsordnung 1960 (StVO 1960), BGBl. Nr. 159/1960",
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336",
+    "version": "2026-04-24"
+  },
+  "speed": {
+    "urban": {
+      "default": 50,
+      "section": "§ 20 Abs. 2 StVO"
+    },
+    "rural": {
+      "default": 100,
+      "bus": 80,
+      "hgv": 70,
+      "trailer": 70,
+      "section": "§ 20 Abs. 2 StVO; § 58 Abs. 1 Z 1 lit. a, b, Z 2 lit. e KDV 1967"
+    },
+    "motorway": {
+      "default": 130,
+      "bus": 100,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "§ 20 Abs. 2 StVO; § 58 Abs. 1 Z 1 lit. a, b, Z 2 lit. e KDV 1967"
+    },
+    "urban_motorway": {
+      "default": 130,
+      "bus": 100,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "§ 20 Abs. 2 StVO; § 58 Abs. 1 Z 1 lit. a, b, Z 2 lit. e KDV 1967"
+    },
+    "motorroad": {
+      "default": 100,
+      "bus": 100,
+      "hgv": 80,
+      "trailer": 80,
+      "section": "§ 20 Abs. 2, § 47 StVO; § 58 Abs. 1 Z 1 lit. a, b, Z 2 lit. e KDV 1967"
+    },
+    "urban_motorroad": {
+      "default": 50,
+      "section": "§ 20 Abs. 2 StVO"
+    },
+    "living_street": {
+      "default": 5,
+      "section": "§ 76b Abs. 3 StVO (Schrittgeschwindigkeit, ohne km/h-Wert; ca. 5 km/h: UVS Wien 03.07.1995, 03/08/1562/94)"
+    }
+  }
+}
